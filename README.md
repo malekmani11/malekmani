@@ -1,9 +1,5 @@
 # malekmani
 🎨 Enhance your GitHub profile with this amazing tool, which allows you to create a personalized README quickly and easily. This profile README generator is the best you'll find 🚀
-<div align="center">
-  <img height="150" src="![profile](https://github.com/user-attachments/assets/a5991aa9-77bf-43f3-815e-c2a0bb947397)
-"  />
-</div>
 
 ###
 
@@ -90,9 +86,6 @@
 </div>
 
 ###
-
-<h3 align="left">🔥   My Stats :</h3>
-
 ###
 
 <div align="center">
