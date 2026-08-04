@@ -1,110 +1,56 @@
-# malekmani
-🎨 Enhance your GitHub profile with this amazing tool, which allows you to create a personalized README quickly and easily. This profile README generator is the best you'll find 🚀
+# Hi, I'm Malek 👋
 
-###
+**Full Stack Software Engineer** — Java / Spring Boot on the backend, Angular & React on the frontend, Flutter for mobile.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/malek-mani-b70126225/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
-  </a>
+Graduated from Polytechnique Sousse (2026). I build complete products, not demos: REST APIs, web clients, mobile apps and the AI services behind them.
 
-  <a href="https://www.youtube.com/@malekmani7619" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo" />
-  </a>
+📍 Sousse, Tunisia — relocating to Doha, Qatar · open to remote
+📩 manimalek507@gmail.com
 
-  <a href="https://www.instagram.com/TON_INSTAGRAM/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
-  </a>
+[![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)](https://www.linkedin.com/in/malekmani11/)
 
-  <a href="https://discord.com/channels/@me/1111624276215332916" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo" />
-  </a>
+---
 
-  <a href="https://web.whatsapp.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo" />
-  </a>
-</div>
+## 🔭 What I'm working on
 
+**SmartBell Gym** — intelligent gym management platform (final year engineering project, Educanet)
+Spring Boot 3 API with ~193 REST endpoints across ~57 JPA entities · Angular web client · Flutter mobile app · Python/FastAPI AI service (Random Forest + LLM assistant) · Power BI reporting on MySQL 8. Delivered solo over 5 Scrum sprints.
 
-###
+**Sawt Al-Mal3ab** — fan & academy platform for an Arab sports commentator
+Angular · Spring Boot · Flutter. Building the full stack end to end.
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=malekmani11.malekmani11&left_color=pink&right_color=black"  />
-</div>
+---
 
-###
+## 🛠 Tech I actually work with
 
-<h1 align="center">🚀 Welcome to my GitHub Profile!</h1>
+**Backend** Java · Spring Boot 3 · Spring Data JPA · Spring Security · REST APIs · Node.js / Express · Python (FastAPI)
 
-###
+**Frontend** Angular · React · Next.js · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind
 
-<h3 align="left">👩‍💻  About Me</h3>
+**Mobile** Flutter · Dart
 
-###
+**Databases** MySQL · PostgreSQL · MongoDB
 
-<p align="left">I'm Malek from Tunisia 🇹🇳<br><br>- 🔭 Software Engineering student passionate about building real-world apps.<br>- 📚 Currently learning Web development, AI and scalable architectures.<br>- ⚡ I love coding, fitness, and sharing knowledge online.</p>
+**Architecture & Security** Microservices (Spring Cloud, Eureka, API Gateway) · OAuth2 · JWT · Keycloak
 
-###
+**DevOps & Tools** Docker · Kubernetes · GitLab CI/CD · Jenkins · Git · Jira · Scrum · UML
 
-<h3 align="left">🛠 Language and tools :</h3>
+**Data & AI** scikit-learn · LLM integration · Power BI
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="40" alt="argocd logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" height="40" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" height="40" alt="gradle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-line.svg" height="40" alt="jenkins logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/symfony/symfony-original.svg" height="40" alt="symfony logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-</div>
+## 💼 Experience
 
-###
-###
+- **Educanet** — Full Stack Engineer Intern (2026) · SmartBell Gym
+- **INSY2S, France** — Full Stack Developer, part-time & remote (2023–2025) · 2 years with a distributed Scrum team
+- **9antra "The Bridge"** — Full Stack Developer Intern (2025) · e-commerce, React / Next.js / Spring Boot
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=malekmani11&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+---
 
-###
+## 🌍 Languages
+
+Arabic (native) · French · English
+
+---
+
+*Open to full stack engineering roles — available immediately.*
